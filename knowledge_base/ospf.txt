@@ -1,0 +1,1 @@
+OSPF adjacency failures: compare area, timers, authentication, subnet and MTU. Cisco IOS: show ip ospf neighbor; show ip ospf interface. Junos: show ospf neighbor; show ospf interface.
