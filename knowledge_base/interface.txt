@@ -1,0 +1,1 @@
+Interface errors: check link state, CRC counters, duplex and speed. Cisco IOS: show interfaces. Junos: show interfaces extensive. Compare counters over time before recommending changes.
