@@ -1,9 +1,26 @@
 # AI Network Troubleshooting Assistant
 
-Reconstructed portfolio lab; not original employer or university code. Use only authorized lab devices.
+Reconstructed educational portfolio project; not original employer or university code.
 
-## macOS setup
-```sh
+## Architecture
+
+```mermaid
+flowchart TD
+ U[Engineer] --> S[Streamlit UI]
+ S --> R[Python RAG]
+ N[Original technical notes] --> E[Ollama embeddings]
+ R --> E
+ E --> C[ChromaDB ephemeral index]
+ C --> R
+ R --> L[Llama 3.2 local inference]
+ L --> S
+ D[Authorized Cisco or Juniper lab] --> M[Netmiko read-only collector]
+ M -. manual sanitized copy .-> S
+```
+
+## Quick start
+
+```bash
 python3.11 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
@@ -11,7 +28,15 @@ ollama pull llama3.2:3b
 ollama pull nomic-embed-text
 streamlit run app.py
 ```
-Open Ollama first. Paste `sample_logs/ospf.txt` into the UI. Expected: MTU mismatch hypothesis and read-only OSPF checks. Notes are original examples; add your own authorized vendor documentation as text files. Optional device collection: `python device_connector.py HOST USER cisco_ios` (trusted SSH host key required). No real device needed for the sample. Embeddings are rebuilt each analysis. Model output is not guaranteed correct.
 
-## Validation status
-M1 runtime and live device testing pending. Record actual test results, not expected results.
+## Engineering documentation
+
+- [Architecture](docs/architecture.md)
+- [Detailed deployment guide](docs/deployment.md)
+- [Validation and troubleshooting](docs/validation.md)
+
+## Implementation status
+
+Local RAG and read-only collection implemented; vendor documentation corpus and M1 runtime validation pending.
+
+Use only authorized lab environments. No production or measured performance claims.
