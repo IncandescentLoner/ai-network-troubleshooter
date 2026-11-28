@@ -1,0 +1,1 @@
+LAB SYNTHETIC LOG: OSPF neighbor stuck in EXSTART; local MTU 1500, peer MTU 1400.
