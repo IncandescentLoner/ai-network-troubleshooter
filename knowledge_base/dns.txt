@@ -1,0 +1,1 @@
+DNS failures: verify resolver settings, query a known hostname, compare IP connectivity with hostname connectivity. Cisco IOS: show hosts; show ip route. Junos: show configuration system name-server; show route. These are original lab notes, not vendor documentation.
